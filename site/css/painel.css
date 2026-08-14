@@ -1,11 +1,11 @@
 /* ZlSide — painel administrativo */
 
 :root {
-  --accent: #7c5cff;
-  --accent-2: #22d3ee;
-  --bg: #0a0b14;
-  --surface: #11131f;
-  --surface-2: #171a29;
+  --accent: #c2182f;
+  --accent-2: #ff4a5e;
+  --bg: #0c111b;
+  --surface: #121a26;
+  --surface-2: #18222f;
   --line: rgba(255, 255, 255, .1);
   --line-strong: rgba(255, 255, 255, .18);
   --text: #eef0f7;
@@ -65,7 +65,7 @@ a { color: var(--accent-2); }
 }
 .btn:hover { transform: translateY(-1px); }
 .btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
-.btn-primary { background: linear-gradient(120deg, var(--accent), var(--accent-2)); color: #0a0b14; }
+.btn-primary { background: linear-gradient(120deg, var(--accent), var(--accent-2)); color: #fff; }
 .btn-ghost { border-color: var(--line-strong); background: rgba(255, 255, 255, .04); }
 .btn-ghost:hover { border-color: var(--accent-2); }
 .btn-danger { border-color: rgba(248, 113, 113, .5); color: var(--err); }
