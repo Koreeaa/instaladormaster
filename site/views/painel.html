@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel de SEO e conteúdo | ZlSide</title>
+  <link rel="stylesheet" href="/css/painel.css">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <strong>Painel ZlSide</strong>
+    </div>
+    <div class="topbar-actions">
+      <span class="save-state" id="save-state" role="status" aria-live="polite"></span>
+      <a class="btn btn-ghost btn-sm" href="/" target="_blank" rel="noopener">Ver o site</a>
+      <button class="btn btn-primary btn-sm" id="btn-save" type="button">Salvar alterações</button>
+      <button class="btn btn-ghost btn-sm" id="btn-logout" type="button">Sair</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Seções do painel">
+      <ul id="tabs"></ul>
+    </nav>
+    <main class="content" id="content" tabindex="-1">
+      <p class="loading">Carregando…</p>
+    </main>
+  </div>
+
+  <script src="/js/painel.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+{
+  "seo": {
+    "siteUrl": "https://www.zlside.com.br",
+    "title": "ZlSide | Agência Digital de IA, Branding e Social Media",
+    "description": "Chatbot com IA no WhatsApp, identidade visual e gestão de redes sociais em um time só. Peça um diagnóstico gratuito, sem compromisso.",
+    "keywords": "agência digital, chatbot com inteligência artificial, automação de atendimento whatsapp, identidade visual, gestão de redes sociais, social media, marketing digital, agência de marketing zona leste, criação de logotipo, tráfego pago",
+    "author": "ZlSide",
+    "locale": "pt_BR",
+    "language": "pt-BR",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "",
+    "ogImage": "/img/og-cover.png",
+    "ogImageAlt": "ZlSide — agência digital de IA, identidade visual e social media",
+    "themeColor": "#0c111b",
+    "sitemapChangefreq": "weekly",
+    "sitemapPriority": "1.0"
+  },
+  "tracking": {
+    "gtmId": "",
+    "ga4Id": "",
+    "googleAdsId": "",
+    "googleAdsLabel": "",
+    "metaPixelId": "",
+    "tiktokPixelId": "",
+    "linkedinPartnerId": "",
+    "pinterestTagId": "",
+    "hotjarId": "",
+    "clarityId": "",
+    "googleSiteVerification": "",
+    "bingSiteVerification": "",
+    "facebookDomainVerification": "",
+    "headScripts": "",
+    "bodyStartScripts": "",
+    "bodyEndScripts": "",
+    "leadEventName": "Lead",
+    "whatsappEventName": "Contact"
+  },
+  "brand": {
+    "logoText": "ZlSide",
+    "logoAccent": "Side",
+    "logoImage": "",
+    "accent": "#c2182f",
+    "accent2": "#ff4a5e",
+    "bg": "#0c111b"
+  },
+  "business": {
+    "name": "ZlSide",
+    "legalName": "ZlSide Agência Digital",
+    "tagline": "Sua empresa onde o seu cliente está.",
+    "cnpj": "",
+    "phone": "+55 11 90000-0000",
+    "whatsapp": "5511900000000",
+    "whatsappMessage": "Olá! Vim pelo site e quero um diagnóstico gratuito da minha empresa.",
+    "email": "contato@zlside.com.br",
+    "street": "",
+    "district": "Zona Leste",
+    "city": "São Paulo",
+    "state": "SP",
+    "postalCode": "",
+    "country": "BR",
+    "latitude": "",
+    "longitude": "",
+    "priceRange": "$$",
+    "openingHours": "Mo-Fr 09:00-18:00",
+    "areaServed": [
+      "São Paulo",
+      "Zona Leste",
+      "Grande São Paulo",
+      "Brasil"
+    ],
+    "foundingYear": "2023",
+    "social": {
+      "instagram": "https://www.instagram.com/zlside",
+      "facebook": "",
+      "linkedin": "",
+      "youtube": "",
+      "tiktok": ""
+    }
+  },
+  "hero": {
+    "eyebrow": "Agência digital completa · IA + Branding + Social Media",
+    "h1": "Sua empresa atendendo, vendendo e sendo lembrada — 24 horas por dia",
+    "sub": "Unimos inteligência artificial no WhatsApp, identidade visual de verdade e gestão de redes sociais em um só time. Você para de perder cliente por demora na resposta e passa a ser a marca que o seu bairro, sua cidade e o Brasil reconhecem.",
+    "ctaPrimary": "Quero meu diagnóstico gratuito",
+    "ctaSecondary": "Ver o que fazemos",
+    "note": "Diagnóstico sem custo · Resposta em até 1 dia útil · Sem compromisso",
+    "badges": [
+      "Chatbot com IA no WhatsApp",
+      "Identidade visual completa",
+      "Social media + tráfego",
+      "Suporte humano de verdade"
+    ]
+  },
+  "stats": [
+    {
+      "value": "24/7",
+      "label": "Atendimento no ar, sem folga e sem férias"
+    },
+    {
+      "value": "-80%",
+      "label": "Do tempo gasto respondendo as mesmas perguntas"
+    },
+    {
+      "value": "3x",
+      "label": "Mais conversas viram orçamento com funil automatizado"
+    },
+    {
+      "value": "7 dias",
+      "label": "Da assinatura ao seu chatbot rodando"
+    }
+  ],
+  "problems": {
+    "title": "Se você reconhece isso, o problema não é falta de esforço",
+    "sub": "É falta de sistema. Toda empresa que cresce trava nos mesmos quatro pontos — e todos eles têm solução.",
+    "items": [
+      {
+        "icon": "clock",
+        "title": "Cliente perguntou e ninguém respondeu",
+        "text": "A pessoa manda mensagem às 21h, você responde às 9h do dia seguinte — e ela já comprou do concorrente que respondeu na hora."
+      },
+      {
+        "icon": "repeat",
+        "title": "Sua equipe responde a mesma coisa o dia inteiro",
+        "text": "Preço, horário, endereço, formas de pagamento. Horas de trabalho qualificado gastas com o que um robô bem treinado resolve em segundos."
+      },
+      {
+        "icon": "eye",
+        "title": "Sua marca não parece do tamanho que você é",
+        "text": "Logo feita às pressas, cores diferentes em cada post, orçamento em papel timbrado torto. O cliente sente isso — e cobra desconto por isso."
+      },
+      {
+        "icon": "chart",
+        "title": "Você posta, mas não vende",
+        "text": "Conteúdo sem estratégia é hobby caro. Sem funil, sem oferta e sem constância, rede social vira vaidade em vez de faturamento."
+      }
+    ]
+  },
+  "services": {
+    "title": "Três frentes, um time só, um resultado combinado",
+    "sub": "Você não precisa contratar uma agência para a marca, um freelancer para o Instagram e um programador para o robô. A ZlSide entrega tudo conversando entre si.",
+    "items": [
+      {
+        "slug": "ia-automacao",
+        "icon": "bot",
+        "tag": "Mais vendido",
+        "title": "Inteligência Artificial e Automação no WhatsApp",
+        "text": "Criamos e treinamos o chatbot que atende, qualifica, agenda e vende pela sua empresa — no WhatsApp, no Instagram e no site. Com múltiplos atendentes, filas, funil e relatórios.",
+        "bullets": [
+          "Chatbot com IA treinado com o conteúdo do seu negócio",
+          "Multiatendimento: vários atendentes em um número só",
+          "Distribuição por filas, setores e horários",
+          "Disparos e campanhas dentro das boas práticas",
+          "Integração com CRM, agenda e pagamento",
+          "Relatórios de conversas, respostas e conversão"
+        ]
+      },
+      {
+        "slug": "identidade-visual",
+        "icon": "brush",
+        "tag": "",
+        "title": "Identidade Visual e Branding",
+        "text": "Construímos a marca que o seu cliente confia antes mesmo de falar com você: logotipo, paleta, tipografia, aplicações e um manual para nada mais sair do padrão.",
+        "bullets": [
+          "Logotipo principal, versões e símbolo",
+          "Paleta de cores e tipografia proprietárias",
+          "Manual de marca (brandbook) em PDF",
+          "Papelaria, assinatura de e-mail e materiais",
+          "Templates prontos para posts e stories",
+          "Posicionamento e tom de voz da marca"
+        ]
+      },
+      {
+        "slug": "social-media",
+        "icon": "megaphone",
+        "tag": "",
+        "title": "Social Media e Tráfego",
+        "text": "Conteúdo com objetivo comercial e mídia paga para acelerar. Planejamento mensal, produção, publicação e relatório — sem você precisar lembrar de postar.",
+        "bullets": [
+          "Planejamento editorial mensal por objetivo",
+          "Criação de posts, reels e stories",
+          "Gestão e publicação nas redes",
+          "Campanhas de tráfego pago (Meta e Google)",
+          "Otimização de perfil e SEO local no Google",
+          "Relatório mensal com números que importam"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "title": "Como a gente trabalha",
+    "sub": "Processo curto, previsível e sem enrolação. Você sabe o que acontece em cada semana.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Diagnóstico gratuito",
+        "text": "Conversa de 30 minutos para entender o seu negócio, seus gargalos e o que dá mais resultado primeiro. Sem custo e sem compromisso."
+      },
+      {
+        "n": "02",
+        "title": "Plano sob medida",
+        "text": "Você recebe uma proposta com escopo, prazo e investimento claros. Nada de pacote engessado nem surpresa na fatura."
+      },
+      {
+        "n": "03",
+        "title": "Construção e treino",
+        "text": "Criamos a marca, montamos o chatbot e treinamos a IA com o conteúdo real da sua empresa. Você acompanha e aprova."
+      },
+      {
+        "n": "04",
+        "title": "No ar e otimizando",
+        "text": "Colocamos tudo para rodar, treinamos a sua equipe e acompanhamos os números todo mês para melhorar o que já está funcionando."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Quem já parou de perder cliente",
+    "sub": "Resultados de empresas que decidiram organizar atendimento, marca e presença digital ao mesmo tempo.",
+    "items": [
+      {
+        "name": "Cliente ZlSide",
+        "role": "Clínica · São Paulo/SP",
+        "text": "O robô passou a responder e agendar sozinho fora do horário. Recuperamos as conversas que antes morriam de madrugada.",
+        "rating": 5
+      },
+      {
+        "name": "Cliente ZlSide",
+        "role": "Comércio · Zona Leste/SP",
+        "text": "A marca nova mudou a percepção de preço. Paramos de brigar por desconto e começamos a ser comparados pelo serviço.",
+        "rating": 5
+      },
+      {
+        "name": "Cliente ZlSide",
+        "role": "Serviços · Grande São Paulo",
+        "text": "Antes eram três pessoas respondendo a mesma pergunta. Hoje elas cuidam de quem está pronto para fechar.",
+        "rating": 5
+      }
+    ]
+  },
+  "plans": {
+    "title": "Escolha por onde começar",
+    "sub": "Todos os planos incluem implantação, treinamento da sua equipe e suporte. Você pode subir de plano quando quiser.",
+    "note": "Valores sob consulta e adaptados ao porte da empresa. Peça a proposta no diagnóstico gratuito.",
+    "items": [
+      {
+        "name": "Essencial",
+        "highlight": false,
+        "price": "Sob consulta",
+        "period": "",
+        "pitch": "Para quem precisa parar de perder mensagem agora.",
+        "features": [
+          "Chatbot com IA no WhatsApp",
+          "Multiatendimento com filas",
+          "Fluxo de qualificação de leads",
+          "Implantação e treinamento",
+          "Suporte por WhatsApp"
+        ],
+        "cta": "Falar sobre o Essencial"
+      },
+      {
+        "name": "Crescimento",
+        "highlight": true,
+        "price": "Sob consulta",
+        "period": "",
+        "pitch": "O pacote completo: atender bem e ser lembrado.",
+        "features": [
+          "Tudo do Essencial",
+          "Identidade visual completa + brandbook",
+          "Gestão de redes sociais",
+          "Templates de posts e stories",
+          "Relatório mensal de resultados",
+          "Otimização de perfil e SEO local"
+        ],
+        "cta": "Quero o Crescimento"
+      },
+      {
+        "name": "Performance",
+        "highlight": false,
+        "price": "Sob consulta",
+        "period": "",
+        "pitch": "Para escalar com mídia paga e integrações.",
+        "features": [
+          "Tudo do Crescimento",
+          "Tráfego pago (Meta e Google)",
+          "Integrações com CRM e agenda",
+          "Campanhas e disparos segmentados",
+          "Reunião mensal de estratégia",
+          "Atendimento prioritário"
+        ],
+        "cta": "Quero escalar"
+      }
+    ]
+  },
+  "guarantee": {
+    "title": "O risco é nosso, não seu",
+    "text": "O diagnóstico é gratuito e o plano é apresentado antes de qualquer pagamento. Se durante a implantação você entender que não faz sentido, a gente para — sem multa e sem letra miúda.",
+    "items": [
+      "Escopo e prazo por escrito",
+      "Sem fidelidade abusiva",
+      "Você é dono dos seus dados e da sua marca"
+    ]
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "sub": "As dúvidas que mais chegam antes de começar.",
+    "items": [
+      {
+        "q": "Quanto tempo leva para o chatbot com IA estar funcionando?",
+        "a": "Em geral, de 5 a 7 dias úteis a partir da aprovação do plano e do envio das informações da sua empresa. Projetos com integrações mais complexas podem levar um pouco mais, e o prazo é sempre combinado por escrito antes de começar."
+      },
+      {
+        "q": "A automação vai substituir minha equipe de atendimento?",
+        "a": "Não. Ela substitui a parte repetitiva: preço, horário, endereço, dúvidas comuns e triagem. O cliente que está pronto para comprar chega até a sua equipe já qualificado, e a conversa pode ser assumida por uma pessoa a qualquer momento."
+      },
+      {
+        "q": "Preciso trocar o meu número de WhatsApp?",
+        "a": "Não. Trabalhamos com o número que a sua empresa já usa e que os seus clientes já conhecem, com vários atendentes operando ao mesmo tempo nesse mesmo número."
+      },
+      {
+        "q": "Vocês atendem empresas fora de São Paulo?",
+        "a": "Sim. A implantação é feita remotamente e atendemos empresas de todo o Brasil. Para clientes da Zona Leste e da Grande São Paulo também fazemos reuniões presenciais quando faz sentido."
+      },
+      {
+        "q": "Quanto custa? Existe fidelidade?",
+        "a": "O investimento varia com o porte da empresa e o escopo escolhido, e é apresentado na proposta após o diagnóstico gratuito. Não trabalhamos com fidelidade abusiva: o contrato traz escopo, prazo e condições de encerramento de forma clara."
+      },
+      {
+        "q": "A identidade visual é minha depois de pronta?",
+        "a": "Sim. Você recebe todos os arquivos abertos e editáveis, o manual da marca e a cessão dos direitos de uso. A marca é da sua empresa, não da agência."
+      },
+      {
+        "q": "Disparo de mensagens em massa não bloqueia meu número?",
+        "a": "Bloqueia quando é feito de qualquer jeito. Nós trabalhamos com aquecimento gradual, listas com opt-in, segmentação e limites de envio, e orientamos sobre boas práticas e LGPD para proteger a reputação do seu número."
+      },
+      {
+        "q": "Como funciona o diagnóstico gratuito?",
+        "a": "É uma conversa de cerca de 30 minutos, por WhatsApp ou vídeo, em que mapeamos o seu atendimento, a sua marca e a sua presença digital. Você sai dela com um plano de prioridades, mesmo que decida não contratar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Amanhã de manhã você pode ter um time inteiro trabalhando por você",
+    "text": "Comece pelo diagnóstico gratuito. Em 30 minutos você entende exatamente o que está travando o seu crescimento — e o que resolver primeiro.",
+    "button": "Falar agora no WhatsApp",
+    "note": "Atendimento de segunda a sexta, das 9h às 18h. Fora do horário, o robô responde."
+  },
+  "form": {
+    "title": "Prefere que a gente ligue?",
+    "sub": "Deixe seus dados e um especialista entra em contato com a sua proposta.",
+    "button": "Quero minha proposta",
+    "success": "Recebemos seus dados! Em até 1 dia útil um especialista entra em contato.",
+    "error": "Não conseguimos enviar agora. Chame no WhatsApp que a gente responde na hora.",
+    "privacy": "Seus dados são usados apenas para este contato comercial, conforme a LGPD. Nada de spam."
+  },
+  "footer": {
+    "about": "A ZlSide é uma agência digital que coloca a sua empresa onde o seu cliente está: no WhatsApp, nas redes e no Google. Unimos inteligência artificial, identidade visual e social media em um único time.",
+    "copyright": "ZlSide. Todos os direitos reservados.",
+    "links": [
+      {
+        "label": "Sobre o CEO",
+        "href": "/sobre-o-ceo/"
+      },
+      {
+        "label": "Serviços",
+        "href": "#servicos"
+      },
+      {
+        "label": "Como funciona",
+        "href": "#processo"
+      },
+      {
+        "label": "Planos",
+        "href": "#planos"
+      },
+      {
+        "label": "Dúvidas",
+        "href": "#faq"
+      },
+      {
+        "label": "Contato",
+        "href": "#contato"
+      }
+    ]
+  },
+  "nav": [
+    {
+      "label": "Serviços",
+      "href": "#servicos"
+    },
+    {
+      "label": "Como funciona",
+      "href": "#processo"
+    },
+    {
+      "label": "Resultados",
+      "href": "#resultados"
+    },
+    {
+      "label": "Planos",
+      "href": "#planos"
+    },
+    {
+      "label": "Dúvidas",
+      "href": "#faq"
+    },
+    {
+      "label": "Sobre o CEO",
+      "href": "/sobre-o-ceo/"
+    }
+  ],
+  "admin": {
+    "user": "admin",
+    "passHash": "",
+    "salt": ""
+  },
+  "ceo": {
+    "seoTitle": "Sobre o CEO da ZlSide | Quem está por trás da agência",
+    "seoDescription": "Conheça o fundador da ZlSide: a história, a visão e o time por trás da agência de IA, identidade visual e social media.",
+    "eyebrow": "Sobre o CEO",
+    "name": "Nome do CEO",
+    "role": "Fundador e CEO da ZlSide",
+    "photo": "",
+    "headline": "A agência que eu queria ter contratado quando comecei",
+    "intro": "Comecei atendendo empresas que perdiam cliente por demora na resposta e marca que não representava o tamanho do negócio. A ZlSide nasceu para resolver as duas coisas ao mesmo tempo — com tecnologia de verdade e sem enrolação.",
+    "bio": "Escreva aqui a sua trajetória: como começou, o que aprendeu no caminho e por que decidiu fundar a ZlSide. Esse é o texto que cria conexão com quem chega pelo Google, então fale como você falaria numa reunião: direto, concreto e com exemplos reais do que você já resolveu para os seus clientes.",
+    "quote": "Tecnologia só vale quando o telefone do cliente toca mais. O resto é enfeite.",
+    "linkedin": "",
+    "instagram": "",
+    "email": "",
+    "statsTitle": "Em números",
+    "stats": [
+      {
+        "value": "+X anos",
+        "label": "de mercado digital"
+      },
+      {
+        "value": "+X",
+        "label": "empresas atendidas"
+      },
+      {
+        "value": "+X",
+        "label": "projetos entregues"
+      }
+    ],
+    "valuesTitle": "No que eu acredito",
+    "values": [
+      {
+        "icon": "shield",
+        "title": "Clareza antes do contrato",
+        "text": "Escopo, prazo e preço por escrito. Ninguém assina no escuro e ninguém descobre custo depois."
+      },
+      {
+        "icon": "chart",
+        "title": "Resultado que aparece no caixa",
+        "text": "Curtida é consequência. O que a gente persegue é conversa qualificada virando venda."
+      },
+      {
+        "icon": "bot",
+        "title": "Tecnologia a serviço da pessoa",
+        "text": "A IA cuida do repetitivo para que a sua equipe cuide de quem está pronto para comprar."
+      }
+    ],
+    "timelineTitle": "A trajetória",
+    "timeline": [
+      {
+        "year": "20XX",
+        "title": "O começo",
+        "text": "Descreva aqui o ponto de partida da sua carreira."
+      },
+      {
+        "year": "20XX",
+        "title": "A virada",
+        "text": "O momento em que você entendeu o problema que hoje resolve."
+      },
+      {
+        "year": "20XX",
+        "title": "Nasce a ZlSide",
+        "text": "A fundação da agência e o que mudou a partir dali."
+      }
+    ],
+    "ctaTitle": "Quer conversar direto comigo?",
+    "ctaText": "O diagnóstico gratuito é uma conversa de 30 minutos sobre o seu negócio — sem script de vendas.",
+    "ctaButton": "Falar no WhatsApp"
+  }
+}

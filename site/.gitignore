@@ -1,0 +1,14 @@
+# Conteúdo editado pelo painel — vive no servidor, não no repositório.
+dados/site.json
+dados/leads.json
+dados/tentativas.json
+dados/*.tmp
+
+# Gerados automaticamente ao salvar no painel.
+robots.txt
+sitemap.xml
+
+# Imagens enviadas pelo painel.
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess

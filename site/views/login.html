@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel ZlSide</title>
+  <link rel="stylesheet" href="/css/painel.css">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+</head>
+<body class="login-body">
+  <main class="login-card">
+    <div class="login-brand">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <strong>Painel ZlSide</strong>
+    </div>
+    <p class="login-sub">Entre para editar o SEO e o conteúdo do site.</p>
+
+    <form id="login-form">
+      <div class="field">
+        <label for="user">Usuário</label>
+        <input id="user" name="user" type="text" autocomplete="username" required autofocus>
+      </div>
+      <div class="field">
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Entrar</button>
+      <p class="feedback" role="alert"></p>
+    </form>
+  </main>
+
+  <script>
+    document.getElementById('login-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var form = e.target;
+      var feedback = form.querySelector('.feedback');
+      var button = form.querySelector('button');
+      button.disabled = true;
+      feedback.textContent = '';
+
+      fetch('/api.php?r=login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ user: form.user.value, password: form.password.value })
+      })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+        .then(function (res) {
+          if (res.ok && res.body.ok) { window.location.reload(); return; }
+          feedback.textContent = res.body.error || 'Não foi possível entrar.';
+          button.disabled = false;
+        })
+        .catch(function () {
+          feedback.textContent = 'Falha de conexão com o servidor.';
+          button.disabled = false;
+        });
+    });
+  </script>
+</body>
+</html>

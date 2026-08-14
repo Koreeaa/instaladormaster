@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  {{SEO_HEAD}}
+  <link rel="preload" href="/css/style.css" as="style">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/favicon.svg">
+  <style>:root{--accent:{{ACCENT}};--accent-2:{{ACCENT2}};--bg:{{BG}}}</style>
+  {{STRUCTURED_DATA}}
+  {{TRACK_HEAD}}
+</head>
+<body>
+  {{TRACK_BODY}}
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="wrap header-inner">
+      <a class="logo" href="/" aria-label="{{LOGO_MAIN}}{{LOGO_ACCENT}} — página inicial">
+        {{LOGO}}
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Navegação principal">
+        <ul>{{NAV}}</ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="{{WHATSAPP}}" target="_blank" rel="noopener" data-cta="header-whatsapp">
+          Falar no WhatsApp
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============================ HERO ============================ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">{{HERO_EYEBROW}}</p>
+          <h1 id="hero-title">{{HERO_H1}}</h1>
+          <p class="lede">{{HERO_SUB}}</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="{{WHATSAPP}}" target="_blank" rel="noopener" data-cta="hero-primary">
+              {{HERO_CTA1}}
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#servicos" data-cta="hero-secondary">{{HERO_CTA2}}</a>
+          </div>
+
+          <p class="hero-note">{{HERO_NOTE}}</p>
+          <ul class="hero-badges">{{HERO_BADGES}}</ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Simulação de atendimento automatizado">
+          <div class="chat-head">
+            <span class="chat-avatar" aria-hidden="true"></span>
+            <div>
+              <strong>Atendimento {{LOGO_MAIN}}{{LOGO_ACCENT}}</strong>
+              <span class="chat-status">online agora · responde em segundos</span>
+            </div>
+          </div>
+          <ol class="chat-body">
+            <li class="msg msg-in">Oi! Vocês fazem site e cuidam do Instagram também?</li>
+            <li class="msg msg-out">Fazemos sim! Cuidamos da marca, das redes e da automação do WhatsApp. Me conta: qual é o seu ramo?</li>
+            <li class="msg msg-in">Tenho uma clínica. Perco muita mensagem à noite.</li>
+            <li class="msg msg-out">É o caso mais comum. Posso te mostrar um diagnóstico gratuito e já deixar 3 horários pra conversarmos?</li>
+            <li class="msg msg-typing" aria-hidden="true"><span></span><span></span><span></span></li>
+          </ol>
+          <p class="chat-foot">É isso que a sua empresa passa a fazer sozinha — inclusive de madrugada.</p>
+        </aside>
+      </div>
+
+      <div class="wrap">
+        <div class="stats">{{STATS}}</div>
+      </div>
+    </section>
+
+    <!-- ============================ DORES ============================ -->
+    <section class="section" id="problemas" aria-labelledby="problemas-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="problemas-title">{{PROBLEMS_TITLE}}</h2>
+          <p>{{PROBLEMS_SUB}}</p>
+        </header>
+        <div class="pains">{{PROBLEMS}}</div>
+      </div>
+    </section>
+
+    <!-- =========================== SERVIÇOS =========================== -->
+    <section class="section section-alt" id="servicos" aria-labelledby="servicos-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="servicos-title">{{SERVICES_TITLE}}</h2>
+          <p>{{SERVICES_SUB}}</p>
+        </header>
+        <div class="services">{{SERVICES}}</div>
+      </div>
+    </section>
+
+    <!-- =========================== PROCESSO =========================== -->
+    <section class="section" id="processo" aria-labelledby="processo-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="processo-title">{{PROCESS_TITLE}}</h2>
+          <p>{{PROCESS_SUB}}</p>
+        </header>
+        <ol class="steps">{{PROCESS}}</ol>
+      </div>
+    </section>
+
+    <!-- ========================== RESULTADOS ========================== -->
+    <section class="section section-alt" id="resultados" aria-labelledby="resultados-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="resultados-title">{{TESTIMONIALS_TITLE}}</h2>
+          <p>{{TESTIMONIALS_SUB}}</p>
+        </header>
+        <div class="quotes">{{TESTIMONIALS}}</div>
+      </div>
+    </section>
+
+    <!-- ============================ PLANOS ============================ -->
+    <section class="section" id="planos" aria-labelledby="planos-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="planos-title">{{PLANS_TITLE}}</h2>
+          <p>{{PLANS_SUB}}</p>
+        </header>
+        <div class="plans">{{PLANS}}</div>
+        <p class="plans-note">{{PLANS_NOTE}}</p>
+      </div>
+    </section>
+
+    <!-- =========================== GARANTIA =========================== -->
+    <section class="section section-alt" id="garantia" aria-labelledby="garantia-title">
+      <div class="wrap">
+        <div class="guarantee">
+          <span class="guarantee-ico" aria-hidden="true">{{GUARANTEE_ICON}}</span>
+          <div>
+            <h2 id="garantia-title">{{GUARANTEE_TITLE}}</h2>
+            <p>{{GUARANTEE_TEXT}}</p>
+            <ul class="ticks ticks-row">{{GUARANTEE}}</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wrap-narrow">
+        <header class="section-head">
+          <h2 id="faq-title">{{FAQ_TITLE}}</h2>
+          <p>{{FAQ_SUB}}</p>
+        </header>
+        <div class="faq">{{FAQ}}</div>
+      </div>
+    </section>
+
+    <!-- =========================== CONVERSÃO =========================== -->
+    <section class="section cta-final" id="contato" aria-labelledby="contato-title">
+      <div class="wrap cta-grid">
+        <div class="cta-copy">
+          <h2 id="contato-title">{{CTA_TITLE}}</h2>
+          <p class="lede">{{CTA_TEXT}}</p>
+          <a class="btn btn-primary btn-lg" href="{{WHATSAPP}}" target="_blank" rel="noopener" data-cta="final-whatsapp">
+            {{CTA_BUTTON}}
+          </a>
+          <p class="hero-note">{{CTA_NOTE}}</p>
+          <ul class="contact-list">
+            <li><span>WhatsApp / Telefone</span><a href="tel:{{PHONE}}">{{PHONE}}</a></li>
+            <li><span>E-mail</span><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+            <li><span>Atendimento</span><span>{{ADDRESS}}</span></li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h3>{{FORM_TITLE}}</h3>
+          <p class="form-sub">{{FORM_SUB}}</p>
+
+          <form id="lead-form" novalidate>
+            <div class="field">
+              <label for="f-name">Nome<span aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Como podemos te chamar?">
+            </div>
+            <div class="field">
+              <label for="f-phone">WhatsApp com DDD<span aria-hidden="true">*</span></label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(11) 90000-0000">
+            </div>
+            <div class="field">
+              <label for="f-email">E-mail</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br">
+            </div>
+            <div class="field">
+              <label for="f-company">Empresa</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Nome do seu negócio">
+            </div>
+            <div class="field">
+              <label for="f-service">O que você precisa primeiro?</label>
+              <select id="f-service" name="service">{{SERVICE_OPTIONS}}<option value="Não sei ainda">Não sei ainda — quero o diagnóstico</option></select>
+            </div>
+            <div class="field">
+              <label for="f-message">Conte rapidamente o seu cenário</label>
+              <textarea id="f-message" name="message" rows="3" placeholder="Ex.: perco mensagens fora do horário e minha marca está desatualizada."></textarea>
+            </div>
+
+            <p class="hp" aria-hidden="true">
+              <label for="f-website">Não preencha este campo</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </p>
+
+            <button class="btn btn-primary btn-block btn-lg" type="submit">{{FORM_BUTTON}}</button>
+            <p class="form-privacy">{{FORM_PRIVACY}}</p>
+            <p class="form-feedback" role="status" aria-live="polite"
+               data-success="{{FORM_SUCCESS}}" data-error="{{FORM_ERROR}}"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo" href="#topo">{{LOGO}}</a>
+        <p class="footer-about">{{FOOTER_ABOUT}}</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <h2 class="footer-title">Navegação</h2>
+        <ul class="footer-links">{{FOOTER_LINKS}}</ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Contato</h2>
+        <ul class="footer-links">
+          <li><a href="{{WHATSAPP}}" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+          <li><span>{{ADDRESS}}</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Redes</h2>
+        <ul class="footer-links">{{SOCIAL}}</ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© {{YEAR}} {{COPYRIGHT}} {{CNPJ}}</p>
+      <p><a href="#topo">Voltar ao topo</a></p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="{{WHATSAPP}}" target="_blank" rel="noopener" data-cta="float-whatsapp" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.98-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+  </a>
+
+  <script src="/js/main.js" defer></script>
+  {{TRACK_FOOT}}
+</body>
+</html>
